@@ -4,7 +4,7 @@ Public image host. Each subfolder is a self-contained image set with its own REA
 
 ## Sets
 
-- [`champlain/`](./champlain/) — 34 PNG screenshots captured 2026-05-17.
+- [`champlain/`](./champlain/) — 42 Champlain-themed photos (36 JPG + 6 PNG).
 
 ## URL patterns
 
